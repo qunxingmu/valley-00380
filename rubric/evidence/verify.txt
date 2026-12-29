@@ -1,0 +1,140 @@
+$ python3 -V
+Python 3.12.13
+exit 0
+$ python3 -m http.server 18662 --bind 127.0.0.1
+GET /reference/ 200, index bytes identical
+$ node rubric/browser.cjs ../playback
+Chrome 159.0.8154.113 | Node 24.16.0 | Playwright 1.62.1
+R01/R09 1440x900 Asia/Shanghai no horizontal overflow / images loaded
+baseline pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 112000 | 1 | true | editing
+two pine | 2027-07-30 | 2027-08-02 | 2 room(s) | 2 guest(s) | v1 | 224000 | 1 | false | editing
+R04 hidden limiting night jumps back to July 31 with inventory and focus
+partial pine | 2027-07-30 |  | 1 room(s) | 2 guest(s) | v1 |  |  | false | editing
+four pine | 2027-07-30 | 2027-08-03 | 1 room(s) | 2 guest(s) | v1 | 163000 | 0 | false | editing
+capacity pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 3 guest(s) | v1 | 112000 | 1 | false | editing
+family loft | 2027-07-30 | 2027-08-02 | 1 room(s) | 3 guest(s) | v1 | 224000 | 2 | true | editing
+twin ridge | 2027-07-30 | 2027-08-02 | 2 room(s) | 3 guest(s) | v1 | 276100 | 2 | true | editing
+receipt ridge | 2027-07-30 | 2027-08-02 | 2 room(s) | 3 guest(s) | v1 | 276100 | 2 | true | booked
+editAgain ridge | 2027-07-30 | 2027-08-02 | 1 room(s) | 3 guest(s) | v1 | 138050 | 2 | false | editing
+pending pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 112000 | 1 | true | editing
+sold pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 112000 | 0 | false | changed
+rescue loft | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 224000 | 2 | true | booked
+elsewhere ridge | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 138050 | 2 | true | changed
+repriced pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 112550 | 1 | true | changed
+repricedOK pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 112550 | 1 | true | booked
+noConsume pine | 2027-07-30 | 2027-08-02 | 2 room(s) | 2 guest(s) | v1 | 224000 | 1 | false | editing
+restock pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v2 | 112000 | 2 | true | changed
+twoNow pine | 2027-07-30 | 2027-08-02 | 2 room(s) | 2 guest(s) | v2 | 224000 | 2 | true | editing
+empty pine |  |  | 1 room(s) | 2 guest(s) | v1 |  |  | false | editing
+keys pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 112000 | 1 | true | editing
+edge pine | 2027-09-30 | 2027-10-01 | 1 room(s) | 2 guest(s) | v1 | 38000 | 3 | true | editing
+restart pine | 2027-06-04 |  | 1 room(s) | 2 guest(s) | v1 |  |  | false | editing
+R02/R08 two-click restart, arrow window crossing, lower/upper boundaries, Enter and Space passed
+drag pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 112000 | 1 | true | editing
+R02/R03 122 nights | rooms and guests upper limits | sold nights block confirmation
+R03/R10 browser-only alternate input: pine 2027-07-31 [47725,4]
+newData pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 118725 | 2 | true | editing
+newTwo pine | 2027-07-30 | 2027-08-02 | 2 room(s) | 2 guest(s) | v1 | 237450 | 2 | true | editing
+R01/R09 390x844 America/Los_Angeles no horizontal overflow / images loaded
+west pine | 2027-07-30 | 2027-08-02 | 1 room(s) | 2 guest(s) | v1 | 112000 | 1 | true | editing
+R09 [data-day="2027-07-31"] bottom 414.0 dock 773.0
+R09 #insight bottom 477.5 dock 773.0
+R09 [data-day="2027-08-31"] bottom 675.5 dock 773.0
+R09 #confirm bottom 755.7 dock 773.0
+R09 #tools bottom 755.7 dock 773.0
+R01/R09 320x850 Pacific/Kiritimati no horizontal overflow / images loaded
+R01/R09 760x850 Pacific/Kiritimati no horizontal overflow / images loaded
+R01/R09 768x850 Pacific/Kiritimati no horizontal overflow / images loaded
+R01/R09 1024x850 Pacific/Kiritimati no horizontal overflow / images loaded
+R01/R09 1180x850 Pacific/Kiritimati no horizontal overflow / images loaded
+R01/R09 1280x850 Pacific/Kiritimati no horizontal overflow / images loaded
+PASS 26 downloads, 8 widths, no uncaught errors, no external requests
+exit 0
+$ python3 rubric/check.py --actual ../playback/actual.json
+PASS baseline nights=3 total=112000 min=1 canBook=True phase=editing
+PASS two nights=3 total=224000 min=1 canBook=False phase=editing
+PASS partial nights=0 total=None min=None canBook=False phase=editing
+PASS four nights=4 total=163000 min=0 canBook=False phase=editing
+PASS capacity nights=3 total=112000 min=1 canBook=False phase=editing
+PASS family nights=3 total=224000 min=2 canBook=True phase=editing
+PASS twin nights=3 total=276100 min=2 canBook=True phase=editing
+PASS receipt nights=3 total=276100 min=2 canBook=True phase=booked
+PASS editAgain nights=3 total=138050 min=2 canBook=False phase=editing
+PASS pending nights=3 total=112000 min=1 canBook=True phase=editing
+PASS sold nights=3 total=112000 min=0 canBook=False phase=changed
+PASS rescue nights=3 total=224000 min=2 canBook=True phase=booked
+PASS repriced nights=3 total=112550 min=1 canBook=True phase=changed
+PASS repricedOK nights=3 total=112550 min=1 canBook=True phase=booked
+PASS noConsume nights=3 total=224000 min=1 canBook=False phase=editing
+PASS restock nights=3 total=112000 min=2 canBook=True phase=changed
+PASS twoNow nights=3 total=224000 min=2 canBook=True phase=editing
+PASS empty nights=0 total=None min=None canBook=False phase=editing
+PASS keys nights=3 total=112000 min=1 canBook=True phase=editing
+PASS edge nights=1 total=38000 min=3 canBook=True phase=editing
+PASS restart nights=0 total=None min=None canBook=False phase=editing
+PASS drag nights=3 total=112000 min=1 canBook=True phase=editing
+PASS west nights=3 total=112000 min=1 canBook=True phase=editing
+PASS newData nights=3 total=118725 min=2 canBook=True phase=editing
+PASS newTwo nights=3 total=237450 min=2 canBook=True phase=editing
+PASS elsewhere nights=3 total=138050 min=2 canBook=True phase=changed
+PASS cases=26 mismatches=0
+exit 0
+$ python3 rubric/check.py
+PASS baseline nights=3 total=112000 min=1 canBook=True phase=editing
+PASS two nights=3 total=224000 min=1 canBook=False phase=editing
+PASS partial nights=0 total=None min=None canBook=False phase=editing
+PASS four nights=4 total=163000 min=0 canBook=False phase=editing
+PASS capacity nights=3 total=112000 min=1 canBook=False phase=editing
+PASS family nights=3 total=224000 min=2 canBook=True phase=editing
+PASS twin nights=3 total=276100 min=2 canBook=True phase=editing
+PASS receipt nights=3 total=276100 min=2 canBook=True phase=booked
+PASS editAgain nights=3 total=138050 min=2 canBook=False phase=editing
+PASS pending nights=3 total=112000 min=1 canBook=True phase=editing
+PASS sold nights=3 total=112000 min=0 canBook=False phase=changed
+PASS rescue nights=3 total=224000 min=2 canBook=True phase=booked
+PASS repriced nights=3 total=112550 min=1 canBook=True phase=changed
+PASS repricedOK nights=3 total=112550 min=1 canBook=True phase=booked
+PASS noConsume nights=3 total=224000 min=1 canBook=False phase=editing
+PASS restock nights=3 total=112000 min=2 canBook=True phase=changed
+PASS twoNow nights=3 total=224000 min=2 canBook=True phase=editing
+PASS empty nights=0 total=None min=None canBook=False phase=editing
+PASS keys nights=3 total=112000 min=1 canBook=True phase=editing
+PASS edge nights=1 total=38000 min=3 canBook=True phase=editing
+PASS restart nights=0 total=None min=None canBook=False phase=editing
+PASS drag nights=3 total=112000 min=1 canBook=True phase=editing
+PASS west nights=3 total=112000 min=1 canBook=True phase=editing
+PASS newData nights=3 total=118725 min=2 canBook=True phase=editing
+PASS newTwo nights=3 total=237450 min=2 canBook=True phase=editing
+PASS elsewhere nights=3 total=138050 min=2 canBook=True phase=changed
+PASS cases=26 mismatches=0
+exit 0
+$ python3 rubric/check.py --negative
+PASS two nights=3 total=224000 min=1 canBook=False phase=editing
+PASS partial nights=0 total=None min=None canBook=False phase=editing
+PASS four nights=4 total=163000 min=0 canBook=False phase=editing
+PASS capacity nights=3 total=112000 min=1 canBook=False phase=editing
+PASS family nights=3 total=224000 min=2 canBook=True phase=editing
+PASS twin nights=3 total=276100 min=2 canBook=True phase=editing
+PASS receipt nights=3 total=276100 min=2 canBook=True phase=booked
+PASS editAgain nights=3 total=138050 min=2 canBook=False phase=editing
+PASS pending nights=3 total=112000 min=1 canBook=True phase=editing
+PASS sold nights=3 total=112000 min=0 canBook=False phase=changed
+PASS rescue nights=3 total=224000 min=2 canBook=True phase=booked
+PASS repriced nights=3 total=112550 min=1 canBook=True phase=changed
+PASS repricedOK nights=3 total=112550 min=1 canBook=True phase=booked
+PASS noConsume nights=3 total=224000 min=1 canBook=False phase=editing
+PASS restock nights=3 total=112000 min=2 canBook=True phase=changed
+PASS twoNow nights=3 total=224000 min=2 canBook=True phase=editing
+PASS empty nights=0 total=None min=None canBook=False phase=editing
+PASS keys nights=3 total=112000 min=1 canBook=True phase=editing
+PASS edge nights=1 total=38000 min=3 canBook=True phase=editing
+PASS restart nights=0 total=None min=None canBook=False phase=editing
+PASS drag nights=3 total=112000 min=1 canBook=True phase=editing
+PASS west nights=3 total=112000 min=1 canBook=True phase=editing
+PASS newData nights=3 total=118725 min=2 canBook=True phase=editing
+PASS newTwo nights=3 total=237450 min=2 canBook=True phase=editing
+PASS elsewhere nights=3 total=138050 min=2 canBook=True phase=changed
+FAIL R03 baseline.total expected=112000 actual=112001
+FAIL cases=26 mismatches=1
+exit 1
+PASS clean directory, live export replay and deliberate 1-cent negative control

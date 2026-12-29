@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f7f2">
+  <title>栖岚山谷客栈 · 预订住宿</title>
+  <link rel="icon" href="../input/pine.svg">
+  <link rel="stylesheet" href="stay.css">
+  <script type="module" src="stay.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
+  <symbol id="mount" viewBox="0 0 48 36"><path d="M2 28 17 4l9 14 6-9 14 19M4 32c12-12 22-15 34-6M15 33c9-6 18-7 27-1"/><circle cx="30" cy="4" r="3" stroke="none" fill="#cd6c36"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.3"/></symbol>
+  <symbol id="undo" viewBox="0 0 24 24"><path d="M4 9a8.3 8.3 0 1 1 .5 7M4 3v6h6"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5-7.5 12-7.5 12S4.5 15 4.5 10a7.5 7.5 0 1 1 15 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect width="18" height="16" x="3" y="5" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m3 0h2m-7 3h2"/></symbol>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="bed" viewBox="0 0 24 24"><path d="M3 19v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6M5 11V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v5M3 16h18M8 10V9h3v1m2 0V9h3v1"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 7.5 0 0 1 16 0"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="lines" viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h14"/><path d="M8 4v4m7 2v4m-5 2v4"/></symbol>
+</svg>
+<header>
+  <div class="wrap bar">
+    <div class="brand"><svg aria-hidden="true"><use href="#mount"/></svg>栖岚旅宿 <span>QILAN STAYS</span></div>
+    <button id="help"><svg><use href="#info"/></svg>预订须知</button>
+    <button id="reset"><svg><use href="#undo"/></svg>重置</button>
+  </div>
+</header>
+<main class="wrap">
+  <div class="hero">
+    <div class="copy">
+      <div class="eyebrow">QILAN &nbsp;·&nbsp; VALLEY LODGE</div>
+      <h1>栖岚山谷客栈</h1>
+      <p><svg><use href="#pin"/></svg>雾杉谷 · 北岸松林 <span></span>海拔 1,680 m</p>
+    </div>
+  </div>
+  <p id="loading" role="status">正在读取房态…</p>
+  <div id="booking" hidden>
+    <div class="choices" id="choices" role="group" aria-label="选择房型"></div>
+    <div class="layout">
+      <section class="box dates" aria-labelledby="pickTitle">
+        <div class="heading">
+          <h2 id="pickTitle"><svg><use href="#cal"/></svg>入住日期</h2>
+          <div class="key"><span><i></i>余 1 间</span><span><del>售罄</del> 可离店</span></div>
+          <button id="clear">重选日期</button>
+        </div>
+        <div class="months">
+          <button aria-label="上一个月" id="prev" class="arrow"><svg><use href="#arr"/></svg></button>
+          <button aria-label="下一个月" id="next" class="arrow"><svg><use href="#arr"/></svg></button>
+          <div id="panels"></div>
+        </div>
+        <div class="insight" id="insight" role="status"></div>
+      </section>
+      <aside class="box summary" id="summary" aria-labelledby="sTitle" tabindex="-1">
+        <div class="heading"><h2 id="sTitle">预订明细</h2><b id="nights"></b></div>
+        <div class="itinerary">
+          <button id="in" aria-label="定位入住日期"></button>
+          <svg><use href="#go"/></svg>
+          <button id="out" aria-label="定位离店日期"></button>
+        </div>
+        <div class="row"><svg><use href="#bed"/></svg><span>房间</span><div id="rooms" class="stepper"></div></div>
+        <div class="row"><svg><use href="#person"/></svg><span>住客</span><div id="guests" class="stepper"></div></div>
+        <div class="bill">
+          <div class="item"><strong id="roomName"></strong><span id="cap"></span></div>
+          <div id="charges"></div>
+          <div id="limits"></div>
+          <div id="issues" role="alert"></div>
+        </div>
+        <div class="total"><span>合计<small>含税</small></span><strong id="price"></strong></div>
+        <button id="confirm" class="primary"></button>
+        <p class="demo">模拟预订 · 无需付款</p>
+      </aside>
+    </div>
+    <footer>
+      <span>栖岚山谷客栈 · 2027 夏秋房历</span>
+      <button id="tools"><svg><use href="#lines"/></svg>模拟与导出</button>
+    </footer>
+    <div class="dock"><div><span id="compact"></span><strong id="compactPrice"></strong></div><button class="primary" id="jump">查看明细<svg><use href="#go"/></svg></button></div>
+  </div>
+</main>
+<dialog id="notice" aria-labelledby="noticeTitle">
+  <h2 id="noticeTitle">预订须知</h2>
+  <p>房费按夜计，离店当天不占房。余量为零的日子也可以退房。住客人数不可超过所选房间总容量。</p>
+  <p>点两次或用鼠标拖选日期。方向键按天或按周移动，回车或空格选取。点明细中的日期可以查看余房。</p>
+  <p>仅模拟 2027 年 6 月至 9 月的住宿，最晚 10 月 1 日退房。所有数据均为虚构，刷新即可重置。</p>
+  <button class="primary" data-close>知道了</button>
+</dialog>
+<dialog id="lab" aria-labelledby="labTitle">
+  <h2 id="labTitle">模拟与导出</h2>
+  <p id="version"></p>
+  <label for="event">下一次有效确认时更新房态</label>
+  <select id="event"></select>
+  <p>设置后先保留本页报价。确认时模拟读取前台的新版本，重新计算后才可以继续。</p>
+  <button id="export">下载当前状态 JSON</button>
+  <button class="primary" data-close>返回预订</button>
+</dialog>
+<dialog id="receipt" aria-labelledby="receiptTitle">
+  <div class="success"><svg><use href="#tick"/></svg></div>
+  <h2 id="receiptTitle">模拟预订成功</h2><div id="result"></div>
+  <p>本次模拟没有扣款，也不会锁定真实房间。</p>
+  <button id="saveResult">下载本次状态 JSON</button>
+  <button class="primary" id="back">返回修改</button>
+</dialog>
+</body></html>

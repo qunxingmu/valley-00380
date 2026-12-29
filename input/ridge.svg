@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 86" preserveAspectRatio="xMidYMid slice"><defs>
+ <linearGradient id="sky" x2=".2" y2="1"><stop stop-color="#d9e6dd"/><stop offset=".6" stop-color="#fff1ce"/><stop offset="1" stop-color="#f5c398"/></linearGradient>
+ <linearGradient id="veil"><stop stop-color="#f8f6eb"/><stop offset=".21" stop-color="#f8f6eb" stop-opacity=".98"/><stop offset=".5" stop-color="#fff5de" stop-opacity="0"/></linearGradient>
+ <linearGradient id="timber" x2="0" y2="1"><stop stop-color="#8b4e30"/><stop offset="1" stop-color="#c18850"/></linearGradient>
+ <pattern id="wall" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1 H5" stroke="#482a1e" stroke-width=".6" opacity=".45"/></pattern>
+ <pattern id="roof" width="6" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-39)"><path d="M1 0V8" stroke="#6f9490" opacity=".45"/></pattern>
+ </defs><rect width="110" height="86" fill="#f2d9ad"/><circle cx="74" cy="22" r="12" fill="#ed8854"/><path d="M0 43L31 22L53 44L84 37L110 48V86H0Z" fill="#9fb1a0"/><path d="M0 64L37 8L58 39L85 16L110 54V83H0Z" fill="#488071"/><path d="M21 32L37 8L56 36L41 28L37 34L32 25Z" fill="#fff8df"/><path d="M0 75Q60 53 110 72V86H0Z" fill="#214d40"/></svg>

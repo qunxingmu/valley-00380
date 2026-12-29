@@ -1,0 +1,18 @@
+{
+  "months": [
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09"
+  ],
+  "first": "2027-06-01",
+  "lastCheckout": "2027-10-01",
+  "start": "2027-07-30",
+  "end": "2027-08-02",
+  "room": "pine",
+  "guests": 2,
+  "rooms": 1,
+  "firstDay": "MO",
+  "currency": "CNY",
+  "version": 1
+}

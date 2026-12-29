@@ -1,0 +1,29 @@
+[
+  {
+    "id": "pine",
+    "name": "松林大床房",
+    "area": 32,
+    "beds": "1 张大床",
+    "capacity": 2,
+    "view": "落地松林窗",
+    "art": "pine.svg"
+  },
+  {
+    "id": "ridge",
+    "name": "山景双床房",
+    "area": 40,
+    "beds": "2 张单人床",
+    "capacity": 2,
+    "view": "观山露台",
+    "art": "ridge.svg"
+  },
+  {
+    "id": "loft",
+    "name": "阁楼家庭房",
+    "area": 58,
+    "beds": "1 张大床 + 2 张单人床",
+    "capacity": 4,
+    "view": "双层阁楼",
+    "art": "loft.svg"
+  }
+]

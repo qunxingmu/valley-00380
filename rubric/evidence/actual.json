@@ -1,0 +1,1374 @@
+{
+  "baseline": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "two": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 64000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 82000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 78000
+      }
+    ],
+    "total": 224000,
+    "min": 1,
+    "blocked": [
+      "2027-07-31"
+    ],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,240",
+      "confirmDisabled": true,
+      "notice": "7月31日仅余 1 间。请减少间数或更改日期。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥640"
+        ],
+        [
+          "2027-07-31",
+          "¥820"
+        ],
+        [
+          "2027-08-01",
+          "¥780"
+        ]
+      ]
+    }
+  },
+  "partial": {
+    "start": "2027-07-30",
+    "end": null,
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [],
+    "total": null,
+    "min": null,
+    "blocked": [],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "—",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": false,
+      "nights": []
+    }
+  },
+  "four": {
+    "start": "2027-07-30",
+    "end": "2027-08-03",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      },
+      {
+        "date": "2027-08-02",
+        "cents": 51000,
+        "left": 0,
+        "amount": 51000
+      }
+    ],
+    "total": 163000,
+    "min": 0,
+    "blocked": [
+      "2027-08-02"
+    ],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,630",
+      "confirmDisabled": true,
+      "notice": "8月2日已售罄。请调整入住日期或更换房型。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ],
+        [
+          "2027-08-02",
+          "¥510"
+        ]
+      ]
+    }
+  },
+  "capacity": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 3,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": true,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": true,
+      "notice": "1 间最多住 2 人，您选择了 3 人。请增加房间或减少人数。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "family": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "loft",
+    "guests": 3,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 74800,
+        "left": 2,
+        "amount": 74800
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 78000,
+        "left": 2,
+        "amount": 78000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 71200,
+        "left": 2,
+        "amount": 71200
+      }
+    ],
+    "total": 224000,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,240",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥748"
+        ],
+        [
+          "2027-07-31",
+          "¥780"
+        ],
+        [
+          "2027-08-01",
+          "¥712"
+        ]
+      ]
+    }
+  },
+  "twin": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "ridge",
+    "guests": 3,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 43550,
+        "left": 3,
+        "amount": 87100
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 48500,
+        "left": 3,
+        "amount": 97000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 46000,
+        "left": 2,
+        "amount": 92000
+      }
+    ],
+    "total": 276100,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,761",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥871"
+        ],
+        [
+          "2027-07-31",
+          "¥970"
+        ],
+        [
+          "2027-08-01",
+          "¥920"
+        ]
+      ]
+    }
+  },
+  "receipt": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "ridge",
+    "guests": 3,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 43550,
+        "left": 3,
+        "amount": 87100
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 48500,
+        "left": 3,
+        "amount": 97000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 46000,
+        "left": 2,
+        "amount": 92000
+      }
+    ],
+    "total": 276100,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "booked",
+    "screen": {
+      "total": "¥2,761",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": true,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥871"
+        ],
+        [
+          "2027-07-31",
+          "¥970"
+        ],
+        [
+          "2027-08-01",
+          "¥920"
+        ]
+      ]
+    }
+  },
+  "editAgain": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "ridge",
+    "guests": 3,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 43550,
+        "left": 3,
+        "amount": 43550
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 48500,
+        "left": 3,
+        "amount": 48500
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 46000,
+        "left": 2,
+        "amount": 46000
+      }
+    ],
+    "total": 138050,
+    "min": 2,
+    "blocked": [],
+    "over": true,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,380.50",
+      "confirmDisabled": true,
+      "notice": "1 间最多住 2 人，您选择了 3 人。请增加房间或减少人数。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥435.50"
+        ],
+        [
+          "2027-07-31",
+          "¥485"
+        ],
+        [
+          "2027-08-01",
+          "¥460"
+        ]
+      ]
+    }
+  },
+  "pending": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "last",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "sold": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 0,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 0,
+    "blocked": [
+      "2027-07-31"
+    ],
+    "over": false,
+    "canBook": false,
+    "version": 2,
+    "applied": [
+      "last"
+    ],
+    "queued": "",
+    "phase": "changed",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": true,
+      "notice": "房态已更新 · 7 月 31 日松林房售罄。已保留选择，请核对新明细。7月31日已售罄。请调整入住日期或更换房型。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "rescue": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "loft",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 74800,
+        "left": 2,
+        "amount": 74800
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 78000,
+        "left": 2,
+        "amount": 78000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 71200,
+        "left": 2,
+        "amount": 71200
+      }
+    ],
+    "total": 224000,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "last"
+    ],
+    "queued": "",
+    "phase": "booked",
+    "screen": {
+      "total": "¥2,240",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": true,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥748"
+        ],
+        [
+          "2027-07-31",
+          "¥780"
+        ],
+        [
+          "2027-08-01",
+          "¥712"
+        ]
+      ]
+    }
+  },
+  "elsewhere": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "ridge",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 43550,
+        "left": 3,
+        "amount": 43550
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 48500,
+        "left": 3,
+        "amount": 48500
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 46000,
+        "left": 2,
+        "amount": 46000
+      }
+    ],
+    "total": 138050,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "last"
+    ],
+    "queued": "",
+    "phase": "changed",
+    "screen": {
+      "total": "¥1,380.50",
+      "confirmDisabled": false,
+      "notice": "房态已更新 · 7 月 31 日松林房售罄。已保留选择，请核对新明细。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥435.50"
+        ],
+        [
+          "2027-07-31",
+          "¥485"
+        ],
+        [
+          "2027-08-01",
+          "¥460"
+        ]
+      ]
+    }
+  },
+  "repriced": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41550,
+        "left": 1,
+        "amount": 41550
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112550,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "adjust"
+    ],
+    "queued": "",
+    "phase": "changed",
+    "screen": {
+      "total": "¥1,125.50",
+      "confirmDisabled": false,
+      "notice": "房态已更新 · 7 月 31 日松林房调价至 ¥415.50。已保留选择，请核对新明细。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥415.50"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "repricedOK": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41550,
+        "left": 1,
+        "amount": 41550
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112550,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "adjust"
+    ],
+    "queued": "",
+    "phase": "booked",
+    "screen": {
+      "total": "¥1,125.50",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": true,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥415.50"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "noConsume": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 64000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 82000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 78000
+      }
+    ],
+    "total": 224000,
+    "min": 1,
+    "blocked": [
+      "2027-07-31"
+    ],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "extra",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,240",
+      "confirmDisabled": true,
+      "notice": "7月31日仅余 1 间。请减少间数或更改日期。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥640"
+        ],
+        [
+          "2027-07-31",
+          "¥820"
+        ],
+        [
+          "2027-08-01",
+          "¥780"
+        ]
+      ]
+    }
+  },
+  "restock": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 3,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "extra"
+    ],
+    "queued": "",
+    "phase": "changed",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "房态已更新 · 7 月 31 日松林房增至 3 间。已保留选择，请核对新明细。",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "twoNow": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 64000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 3,
+        "amount": 82000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 78000
+      }
+    ],
+    "total": 224000,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 2,
+    "applied": [
+      "extra"
+    ],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,240",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥640"
+        ],
+        [
+          "2027-07-31",
+          "¥820"
+        ],
+        [
+          "2027-08-01",
+          "¥780"
+        ]
+      ]
+    }
+  },
+  "empty": {
+    "start": null,
+    "end": null,
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [],
+    "total": null,
+    "min": null,
+    "blocked": [],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "—",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": false,
+      "nights": []
+    }
+  },
+  "keys": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "edge": {
+    "start": "2027-09-30",
+    "end": "2027-10-01",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-09-30",
+        "cents": 38000,
+        "left": 3,
+        "amount": 38000
+      }
+    ],
+    "total": 38000,
+    "min": 3,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥380",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-09-30",
+          "¥380"
+        ]
+      ]
+    }
+  },
+  "restart": {
+    "start": "2027-06-04",
+    "end": null,
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [],
+    "total": null,
+    "min": null,
+    "blocked": [],
+    "over": false,
+    "canBook": false,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "—",
+      "confirmDisabled": true,
+      "notice": "",
+      "receipt": false,
+      "nights": []
+    }
+  },
+  "drag": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "newData": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 47725,
+        "left": 4,
+        "amount": 47725
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 118725,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,187.25",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥477.25"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  },
+  "newTwo": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 2,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 64000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 47725,
+        "left": 4,
+        "amount": 95450
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 78000
+      }
+    ],
+    "total": 237450,
+    "min": 2,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥2,374.50",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥640"
+        ],
+        [
+          "2027-07-31",
+          "¥954.50"
+        ],
+        [
+          "2027-08-01",
+          "¥780"
+        ]
+      ]
+    }
+  },
+  "west": {
+    "start": "2027-07-30",
+    "end": "2027-08-02",
+    "room": "pine",
+    "guests": 2,
+    "rooms": 1,
+    "lines": [
+      {
+        "date": "2027-07-30",
+        "cents": 32000,
+        "left": 2,
+        "amount": 32000
+      },
+      {
+        "date": "2027-07-31",
+        "cents": 41000,
+        "left": 1,
+        "amount": 41000
+      },
+      {
+        "date": "2027-08-01",
+        "cents": 39000,
+        "left": 2,
+        "amount": 39000
+      }
+    ],
+    "total": 112000,
+    "min": 1,
+    "blocked": [],
+    "over": false,
+    "canBook": true,
+    "version": 1,
+    "applied": [],
+    "queued": "",
+    "phase": "editing",
+    "screen": {
+      "total": "¥1,120",
+      "confirmDisabled": false,
+      "notice": "",
+      "receipt": false,
+      "nights": [
+        [
+          "2027-07-30",
+          "¥320"
+        ],
+        [
+          "2027-07-31",
+          "¥410"
+        ],
+        [
+          "2027-08-01",
+          "¥390"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "task": "00380",
+  "scope": "所列 29 个文件和本清单共 30 个文件。清单自身不参与摘要。",
+  "license": "A，见 SOURCES.md",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2424,
+      "sha256": "032ef80406040babf20d56cd5e31ee3dfb076e792d219183f7216f401024d1b8",
+      "origin": "原创说明",
+      "license": "A"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2036,
+      "sha256": "ef512f30d2864090d0d9abec4ec4e8b14ad2296975ca5858827d48def821511d",
+      "origin": "原创说明",
+      "license": "A"
+    },
+    {
+      "path": "brief/01-委托.md",
+      "bytes": 2007,
+      "sha256": "ba5e1c6fa9644485a0ff0237a60c502af33b02a7a0e96d61d2352ce051d73b34",
+      "origin": "原创模拟需求",
+      "license": "A"
+    },
+    {
+      "path": "brief/02-复审变更.md",
+      "bytes": 1850,
+      "sha256": "195bbe31a3caf8d3088d997a3772d187b35ac38e7414b57a4b47728552b7d5aa",
+      "origin": "原创模拟需求",
+      "license": "A"
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 1655,
+      "sha256": "546be5fcf3afa03f7386989c3806ecb8472adf86311ed899cf038717f440e31a",
+      "origin": "合成输入与数据说明",
+      "license": "A"
+    },
+    {
+      "path": "input/calendar.json",
+      "bytes": 290,
+      "sha256": "c72a4c67dc9e98615e0352f00f5e53a26705e9d485cd867bfac149e4236a4e7d",
+      "origin": "合成输入与数据说明",
+      "license": "A"
+    },
+    {
+      "path": "input/events.json",
+      "bytes": 422,
+      "sha256": "8a9970ffdc408e6ba429124bf5c8ee2b012b20b9f0b27088846f464cea8ac5f5",
+      "origin": "合成输入与数据说明",
+      "license": "A"
+    },
+    {
+      "path": "input/loft.svg",
+      "bytes": 3290,
+      "sha256": "b3fa56ac9756c7bb5affc0473e3d46694a2b3fc11df68aded192f8ab48ceb391",
+      "origin": "原创矢量插画",
+      "license": "A"
+    },
+    {
+      "path": "input/nights.json",
+      "bytes": 17620,
+      "sha256": "f53023bacffdbfe15215d87f5cb63fec42aa35acee384e03f6d04763fbd1425c",
+      "origin": "合成输入与数据说明",
+      "license": "A"
+    },
+    {
+      "path": "input/pine.svg",
+      "bytes": 4701,
+      "sha256": "f0ccd8e236995ce80e4888b1037513ca4e51b0d368cd1aaa3e290b60a620f2f3",
+      "origin": "原创矢量插画",
+      "license": "A"
+    },
+    {
+      "path": "input/ridge.svg",
+      "bytes": 1246,
+      "sha256": "ba40897d347dd7305c0d93fbd8da06891cf2420c8cdd7e79b8ccb21dd07290d9",
+      "origin": "原创矢量插画",
+      "license": "A"
+    },
+    {
+      "path": "input/rooms.json",
+      "bytes": 538,
+      "sha256": "0b615d18b8bb0a42e32999e4043e81ce99f326315bf968413e32e2fbfb2864e3",
+      "origin": "合成输入与数据说明",
+      "license": "A"
+    },
+    {
+      "path": "input/valley.svg",
+      "bytes": 98454,
+      "sha256": "9e4504791aff897ee08c63a8dd24000442df5152a83817e7f871d1856039084a",
+      "origin": "原创矢量插画",
+      "license": "A"
+    },
+    {
+      "path": "reference/booking.js",
+      "bytes": 2857,
+      "sha256": "d77ff271aeaa4ca72ef6b86e511cba672beb761e65c08566b637d85ec8f7c514",
+      "origin": "原创网页实现",
+      "license": "A"
+    },
+    {
+      "path": "reference/index.html",
+      "bytes": 6218,
+      "sha256": "2500a9674283b10235df0d8c72f9148f07133c8b5b84710fabc440b8432148f1",
+      "origin": "原创网页实现",
+      "license": "A"
+    },
+    {
+      "path": "reference/stay.css",
+      "bytes": 14318,
+      "sha256": "2751eb91330563be7fad1e867525cff8a968fd821c0fc70a2cf67c4e418f6d94",
+      "origin": "原创网页实现",
+      "license": "A"
+    },
+    {
+      "path": "reference/stay.js",
+      "bytes": 12989,
+      "sha256": "0c4c88a9e25f5951cb64237af76dd85ba6ced379c9a94050f482cdcb382fb2ed",
+      "origin": "原创网页实现",
+      "license": "A"
+    },
+    {
+      "path": "rubric/browser.cjs",
+      "bytes": 10049,
+      "sha256": "697b891ba2f2b8cd415bd6abe1067d8173e8ec17b5959185d29b144e9be9178d",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/check.py",
+      "bytes": 6606,
+      "sha256": "897d1d88d35f3108e4336f2a170600255ea67c994adf0aa551e87448b2bcccd5",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/criteria.md",
+      "bytes": 4518,
+      "sha256": "036d3a39fec2fee05955b0a00e2e249e75dd8c108e08cad4c1e8cf3c7bab5d56",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/distinction.md",
+      "bytes": 1121,
+      "sha256": "d34ef692607c75f515ea283428d40d55f24c6fd08f53378330fc5ca02fc33c1a",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/actual.json",
+      "bytes": 25137,
+      "sha256": "9fb69d06d89ca3f08a8115616228c45fca3e4a47ce76172aaf257dbd56e6f6c5",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/bill-390.png",
+      "bytes": 61208,
+      "sha256": "ce09c542348e34cfbc3dc0b6c34bdf8364f48838780f7d07b994b620f516567b",
+      "origin": "本题浏览器实测截图",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/desktop-1440.png",
+      "bytes": 286696,
+      "sha256": "914d6308288e3deb5abfac5a69ae94b39b41f184a512ac2a23edc684f0e1c2f0",
+      "origin": "本题浏览器实测截图",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/limited-1440.png",
+      "bytes": 295791,
+      "sha256": "e4c60610a1be9363e9e7f6f6ed36a7402854852c428aab4202f1ec1b1121a4d6",
+      "origin": "本题浏览器实测截图",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/mobile-390.png",
+      "bytes": 128443,
+      "sha256": "49f99a797f2ab70abd8c4a8ad61682ab67e7dbf4459e864df51a9d359fee0056",
+      "origin": "本题浏览器实测截图",
+      "license": "A"
+    },
+    {
+      "path": "rubric/evidence/verify.txt",
+      "bytes": 9484,
+      "sha256": "32a8fcb28769f63b6f0f0a0682ec1d3053f7468805360ea5ea0c28d4c41e19b0",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/replay.md",
+      "bytes": 4822,
+      "sha256": "0b6307c7a8eba887715f8a6c75fb7fdd34bc2977bbe8ed3e88baf506b858debc",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    },
+    {
+      "path": "rubric/steps.md",
+      "bytes": 2856,
+      "sha256": "fb5c596f5cdc469d66ead4be9df88cc8038d3449e480b75a1ef95b6aecdda5ba",
+      "origin": "原创验收方法、测试及运行记录",
+      "license": "A"
+    }
+  ]
+}
